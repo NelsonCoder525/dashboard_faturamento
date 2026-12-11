@@ -5,7 +5,7 @@ import re
 # ============================================================
 # CONFIGURAÇÃO
 # ============================================================
-ARQUIVO_EXCEL = "VALOR TOTAL DE FATURAMENTO APROVADO.xlsx"
+ARQUIVO_EXCEL = "VALOR_TOTAL_DE_FATURAMENTO_APROVADO.xlsx"
 BANCO_SQLITE  = "saude.db"
 
 # ============================================================

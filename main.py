@@ -43,7 +43,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 def filtros_sidebar(ano, mes, df):
-    df_filtrada = df[(df["ANO"] == ano) & (df["MES"].isin(mes))]
+    df_filtrada = df[(df["ANO"] == ano) & (df["MES"].isin(mes))].copy()
     return df_filtrada
     
 
